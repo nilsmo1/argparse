@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+
+make clean all
+
+
+echo -e "\n------------------------------ ./example -h ------------------------------\n"
+
+./example -h
+
+echo -e "\n----- ./example --butterfly \"some kind of butterfly-y argument\" -a -----\n"
+
+./example --butterfly "some kind of butterfly-y argument" -a
+
+echo -e "\n-------------- ./example -b something -t \"something else\" --------------\n"
+
+./example -b something -t "something else"
+
+echo -e "\n-------------------------- ./example -c unknown --------------------------\n"
+
+./example -c unknown
+
+echo -e "\n--------------------------------------------------------------------------\n"
+
