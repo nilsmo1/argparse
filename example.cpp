@@ -43,10 +43,6 @@ int main(int argc, char* argv[])
 
     // Get a vector of the options which are detected in argv
     const auto optEntries = ap.getOptions(argc, argv);
-    for (const auto& e : optEntries)
-    {
-        std::cout << utilities::stringList(e.names) << "\n";
-    }
 
     // Define some kind of structure to keep the configuration
     // and use some kind of function to perform some kind of action

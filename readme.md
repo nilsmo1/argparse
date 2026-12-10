@@ -74,7 +74,6 @@ The `run_example` script runs some examples which should output the following:
 ```
 ------------------------------ ./example -h ------------------------------
 
--h, --help
 Detected options:
 -h, --help <null>
 program v1.0.0
@@ -99,8 +98,6 @@ OPTIONS
 
 ----- ./example --butterfly "some kind of butterfly-y argument" -a -----
 
--b, --butterfly
--a, --option-a
 Detected options:
 -b, --butterfly some kind of butterfly-y argument
 -a, --option-a <null>
@@ -112,8 +109,6 @@ t <null>
 
 -------------- ./example -b something -t "something else" --------------
 
--b, --butterfly
--t
 Detected options:
 -b, --butterfly something
 -t something else
